@@ -1171,6 +1171,7 @@
     "Route901"
   ],
   "gMapGroup_IndoorTwilightTown": [
-    "TwilightTown_Apothecary"
+    "TwilightTown_Apothecary",
+    "TwilightTown_AbandonedShack"
   ]
 }

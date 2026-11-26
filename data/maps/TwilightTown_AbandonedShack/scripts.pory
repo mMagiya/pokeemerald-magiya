@@ -1,0 +1,44 @@
+raw `
+
+`
+
+mapscripts TwilightTown_AbandonedShack_MapScripts {
+    
+}
+
+script SIGN_ABANDONEDSHACK_MACHINE {
+    lockall
+    msgbox("The mysterious machine hums\nsteadily. Best not to touch it.")
+    releaseall
+}
+
+script SIGN_ABANDONEDSHACK_PCWARNING {
+    lockall
+    msgbox("TURO's words echo in your mind:\n")
+    msgbox("'Don't fucking touch my shit.'")
+    releaseall
+}
+
+script SIGN_ABANDONEDSHACK_PLANTY {
+    lockall
+    msgbox("It's a plant.\n")
+    msgbox("At least it doesn't seem to hate you.")
+    releaseall
+}
+
+script SCRIPT_ABANDONEDSHACK_BED {
+    lockall
+    msgbox("Rest in the bed?", MSGBOX_YESNO)
+    if (var(VAR_RESULT) == TRUE) {
+        fadescreen(FADE_TO_BLACK)
+        special(HealPlayerParty)
+        playse(MUS_HEAL)
+        waitse
+        releaseall
+        fadescreen(FADE_FROM_BLACK)
+    }
+    else {
+        releaseall
+    }
+    releaseall
+}
