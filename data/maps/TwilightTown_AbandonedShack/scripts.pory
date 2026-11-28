@@ -15,7 +15,7 @@ script SIGN_ABANDONEDSHACK_MACHINE {
 script SIGN_ABANDONEDSHACK_PCWARNING {
     lockall
     msgbox("TURO's words echo in your mind:\n")
-    msgbox("'Don't fucking touch my shit.'")
+    msgbox("'Don't touch the computers.'")
     releaseall
 }
 
@@ -40,5 +40,11 @@ script SCRIPT_ABANDONEDSHACK_BED {
     else {
         releaseall
     }
+    releaseall
+}
+
+script NPC_ABANDONEDSHACK_AITURO1 {
+    lockall
+    msgbox("Hey you little bastard, I'm working.\nLeave me alone.", MSGBOX_NPC)
     releaseall
 }

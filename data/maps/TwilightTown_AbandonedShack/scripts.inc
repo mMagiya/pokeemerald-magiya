@@ -64,10 +64,20 @@ SCRIPT_ABANDONEDSHACK_BED_2:
 # 36 "data/maps/TwilightTown_AbandonedShack/scripts.pory"
 	waitse
 # 37 "data/maps/TwilightTown_AbandonedShack/scripts.pory"
-	fadescreen FADE_FROM_BLACK
-# 38 "data/maps/TwilightTown_AbandonedShack/scripts.pory"
 	releaseall
+# 38 "data/maps/TwilightTown_AbandonedShack/scripts.pory"
+	fadescreen FADE_FROM_BLACK
 	goto SCRIPT_ABANDONEDSHACK_BED_1
+
+
+NPC_ABANDONEDSHACK_AITURO1::
+# 47 "data/maps/TwilightTown_AbandonedShack/scripts.pory"
+	lockall
+# 48 "data/maps/TwilightTown_AbandonedShack/scripts.pory"
+	msgbox NPC_ABANDONEDSHACK_AITURO1_Text_0, MSGBOX_NPC
+# 49 "data/maps/TwilightTown_AbandonedShack/scripts.pory"
+	releaseall
+	return
 
 
 SIGN_ABANDONEDSHACK_MACHINE_Text_0:
@@ -80,7 +90,7 @@ SIGN_ABANDONEDSHACK_PCWARNING_Text_0:
 
 SIGN_ABANDONEDSHACK_PCWARNING_Text_1:
 # 18 "data/maps/TwilightTown_AbandonedShack/scripts.pory"
-	.string "'Don't fucking touch my shit.'$"
+	.string "'Don't touch the computers.'$"
 
 SIGN_ABANDONEDSHACK_PLANTY_Text_0:
 # 24 "data/maps/TwilightTown_AbandonedShack/scripts.pory"
@@ -93,3 +103,7 @@ SIGN_ABANDONEDSHACK_PLANTY_Text_1:
 SCRIPT_ABANDONEDSHACK_BED_Text_0:
 # 31 "data/maps/TwilightTown_AbandonedShack/scripts.pory"
 	.string "Rest in the bed?$"
+
+NPC_ABANDONEDSHACK_AITURO1_Text_0:
+# 48 "data/maps/TwilightTown_AbandonedShack/scripts.pory"
+	.string "Hey you little bastard, I'm working.\nLeave me alone.$"
