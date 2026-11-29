@@ -1,0 +1,61 @@
+raw `
+
+`
+
+mapscripts TwilightTown_Apothecary_MapScripts {
+    
+}
+
+script SFX_CASHREGISTER {
+    playse(SE_SHOP)
+}
+
+script SIGN_APOTHECARY_COFFEE {
+    lock
+    msgbox("This drink doesn't belong to you.\nBest leave it alone.", MSGBOX_SIGN)
+    release
+}
+
+script SIGN_APOTHECARY_BOTTLE {
+    lock
+    msgbox("A bottle of medicine.")
+    msgbox("The list of side effects is\nuncomfortably long.", MSGBOX_SIGN)
+    release
+}
+
+script SIGN_APOTHECARY_SHELF {
+    lock
+    msgbox("There are many powders to choose from.\nYour head hurts trying to read them.", MSGBOX_SIGN)
+    release
+}
+
+script NPC_APOTHECARY_NURSE {
+    lock
+//    setvar(VAR_0x800B, LOCALID_APOTHECARY_NURSE)
+    faceplayer
+    message("How can I help you?")
+    multichoice(25, 5, MULTI_APOTHECARY_NURSE, 0)
+    closemessage
+    switch(var(VAR_RESULT)){
+        case 0:
+            special(HealPlayerParty)
+            playse(MUS_HEAL)
+            waitse
+            msgbox("Come back anytime!", MSGBOX_NPC)
+            release
+        case 1:
+            pokemart(ApothecaryItems1)
+            msgbox("Come back anytime!", MSGBOX_NPC)
+            release
+        case 2:
+        default:
+            releaseall
+    }
+}
+
+mart ApothecaryItems1 {
+    ITEM_POTION
+    ITEM_POKE_BALL
+    ITEM_REVIVE
+    ITEM_GREAT_BALL
+}
