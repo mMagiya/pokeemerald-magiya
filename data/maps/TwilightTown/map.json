@@ -34,6 +34,27 @@
       "elevation": 0,
       "dest_map": "MAP_TWILIGHT_TOWN_ABANDONED_SHACK",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 21,
+      "y": 10,
+      "elevation": 0,
+      "dest_map": "MAP_TWILIGHT_TOWN_INDOOR",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 9,
+      "y": 20,
+      "elevation": 0,
+      "dest_map": "MAP_TWILIGHT_TOWN_INDOOR",
+      "dest_warp_id": "2"
+    },
+    {
+      "x": 20,
+      "y": 22,
+      "elevation": 0,
+      "dest_map": "MAP_TWILIGHT_TOWN_INDOOR",
+      "dest_warp_id": "4"
     }
   ],
   "coord_events": [],

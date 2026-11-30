@@ -404,6 +404,7 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ApricornTre
 // Begin Magiya's Custom Additions
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_AITuro;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HumanTuro;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HologramTuro;
 // End Magiya's Custom Additions
 
 const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM_OBJ_EVENT_GFX] = {
@@ -799,6 +800,7 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
 // Begin Magiya's Custom Additions
     [OBJ_EVENT_GFX_AITURO]                   = &gObjectEventGraphicsInfo_AITuro,
     [OBJ_EVENT_GFX_HUMANTURO]                = &gObjectEventGraphicsInfo_HumanTuro,
+    [OBJ_EVENT_GFX_HOLOGRAMTURO]             = &gObjectEventGraphicsInfo_HologramTuro,
 // End Magiya's Custom Additions
 };
 

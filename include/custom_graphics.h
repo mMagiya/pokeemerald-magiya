@@ -11,3 +11,4 @@ extern const u16 gItemIconPalette_Flygonite[];
 // NPC
 extern const u16 gObjectEventPal_AITuro[];
 extern const u16 gObjectEventPal_HumanTuro[];
+extern const u16 gObjectEventPal_HologramTuro[];

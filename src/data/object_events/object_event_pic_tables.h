@@ -2502,4 +2502,7 @@ static const struct SpriteFrameImage sPicTable_AITuro[] = {
 static const struct SpriteFrameImage sPicTable_HumanTuro[] = {
     overworld_ascending_frames(gObjectEventPic_HumanTuro, 2, 4),
 };
+static const struct SpriteFrameImage sPicTable_HologramTuro[] = {
+    overworld_ascending_frames(gObjectEventPic_HologramTuro, 2, 4),
+};
 // End Magiya's Custom Additions

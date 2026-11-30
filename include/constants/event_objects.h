@@ -416,6 +416,7 @@ enum
 // Begin Magiya's Custom Additions
     OBJ_EVENT_GFX_AITURO,
     OBJ_EVENT_GFX_HUMANTURO,
+    OBJ_EVENT_GFX_HOLOGRAMTURO,
 // End Magiya's Custom Additions
     NUM_OBJ_EVENT_GFX,
 };
@@ -618,6 +619,7 @@ enum
 // Begin Magiya's Custom Additions
 #define OBJ_EVENT_PAL_AITURO                      0x2000
 #define OBJ_EVENT_PAL_HUMANTURO                   0x2001
+#define OBJ_EVENT_PAL_HOLOGRAMTURO                0x2002
 // End Magiya's Custom Additions
 
 // Not a real OW palette tag; used for the white flash applied to followers

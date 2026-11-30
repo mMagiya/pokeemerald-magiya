@@ -1746,3 +1746,5 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/TwilightTown_Apothecary/scripts.inc"
 
 	.include "data/maps/TwilightTown_AbandonedShack/scripts.inc"
+
+	.include "data/maps/TwilightTown_Indoor/scripts.inc"

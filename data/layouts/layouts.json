@@ -9338,7 +9338,7 @@
       "id": "LAYOUT_ROUTE901",
       "name": "Route901_Layout",
       "width": 32,
-      "height": 12,
+      "height": 82,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Petalburg",
       "border_filepath": "data/layouts/Route901/border.bin",
@@ -9363,6 +9363,16 @@
       "secondary_tileset": "gTileset_Lab",
       "border_filepath": "data/layouts/TwilightTown_AbandonedShack/border.bin",
       "blockdata_filepath": "data/layouts/TwilightTown_AbandonedShack/map.bin"
+    },
+    {
+      "id": "LAYOUT_TWILIGHT_TOWN_INDOOR",
+      "name": "TwilightTown_Indoor_Layout",
+      "width": 44,
+      "height": 9,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_GenericBuilding",
+      "border_filepath": "data/layouts/TwilightTown_Indoor/border.bin",
+      "blockdata_filepath": "data/layouts/TwilightTown_Indoor/map.bin"
     }
   ]
 }

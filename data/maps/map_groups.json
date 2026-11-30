@@ -1172,6 +1172,7 @@
   ],
   "gMapGroup_IndoorTwilightTown": [
     "TwilightTown_Apothecary",
-    "TwilightTown_AbandonedShack"
+    "TwilightTown_AbandonedShack",
+    "TwilightTown_Indoor"
   ]
 }

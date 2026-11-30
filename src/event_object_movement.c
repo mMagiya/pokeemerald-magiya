@@ -586,6 +586,7 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
 // Begin Magiya's Custom Additions
     {gObjectEventPal_AITuro,                OBJ_EVENT_PAL_AITURO},
     {gObjectEventPal_HumanTuro,             OBJ_EVENT_PAL_HUMANTURO},
+    {gObjectEventPal_HologramTuro,          OBJ_EVENT_PAL_HOLOGRAMTURO},
 // End Magiya's Custom Additions
 #ifdef BUGFIX
     {NULL,                                  OBJ_EVENT_PAL_TAG_NONE},
