@@ -1,0 +1,64 @@
+raw `
+
+`
+
+mapscripts TwilightTown_AbandonedShack_MapScripts {
+    
+}
+
+script SIGN_ABANDONEDSHACK_MACHINE {
+    lock
+    msgbox("The mysterious machine hums\nsteadily. Best not to touch it.")
+    release
+}
+
+script SIGN_ABANDONEDSHACK_PCWARNING {
+    lock
+    msgbox("TURO's words echo in your mind:\n")
+    msgbox("'Don't touch the computers.'")
+    release
+}
+
+script SIGN_ABANDONEDSHACK_PLANTY {
+    lock
+    msgbox("It's a plant.\n")
+    msgbox("At least it doesn't seem to hate you.")
+    release
+}
+
+script SCRIPT_ABANDONEDSHACK_BED {
+    lock
+    msgbox("Rest in the bed?", MSGBOX_YESNO)
+    if (var(VAR_RESULT) == TRUE) {
+        fadescreen(FADE_TO_BLACK)
+        special(HealPlayerParty)
+        playse(MUS_HEAL)
+        waitse
+        release
+        fadescreen(FADE_FROM_BLACK)
+    }
+    else {
+        release
+    }
+    release
+}
+
+script NPC_ABANDONEDSHACK_AITURO1 {
+    lock
+    random(4)
+    switch (var(VAR_RESULT)) {
+    case 0:
+        msgbox("Please stop pestering me.", MSGBOX_NPC)
+        release
+    case 1:
+        msgbox("Sigh... What do you want?", MSGBOX_NPC)
+        release
+    case 2:
+        msgbox("I can only work so fast...\nyou are not helping.", MSGBOX_NPC)
+        release
+    default:
+        msgbox("Hey you little bastard, I'm working.\nLeave me alone.", MSGBOX_NPC)
+        release
+    }
+    release
+}
