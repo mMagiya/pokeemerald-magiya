@@ -401,6 +401,12 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_UnusedMauvi
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_UnusedMauvilleOldMan2;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ApricornTree;
 
+// Begin Magiya's Custom Additions
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_AITuro;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HumanTuro;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HologramTuro;
+// End Magiya's Custom Additions
+
 const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM_OBJ_EVENT_GFX] = {
     [OBJ_EVENT_GFX_BRENDAN_NORMAL] =           &gObjectEventGraphicsInfo_BrendanNormal,
     [OBJ_EVENT_GFX_BRENDAN_MACH_BIKE] =        &gObjectEventGraphicsInfo_BrendanMachBike,
@@ -756,7 +762,7 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_POLIWRATH]                = &gObjectEventGraphicsInfo_Poliwrath,
     [OBJ_EVENT_GFX_CLEFAIRY]                 = &gObjectEventGraphicsInfo_Clefairy,
     [OBJ_EVENT_GFX_PIDGEOT]                  = &gObjectEventGraphicsInfo_Pidgeot,
-    [OBJ_EVENT_GFX_JIGGLYPUFF]               = &gObjectEventGraphicsInfo_Jigglypuff,
+    [OBJ_EVENT_GFX_JIGGLYPUFF]               = &gObjectEvent1GraphicsInfo_Jigglypuff,
     [OBJ_EVENT_GFX_PIDGEY]                   = &gObjectEventGraphicsInfo_Pidgey,
     [OBJ_EVENT_GFX_CHANSEY]                  = &gObjectEventGraphicsInfo_Chansey,
     [OBJ_EVENT_GFX_OMANYTE]                  = &gObjectEventGraphicsInfo_Omanyte,
@@ -791,6 +797,11 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_DEOXYS_N]                 = &gObjectEventGraphicsInfo_DeoxysN,
     [OBJ_EVENT_GFX_SS_ANNE]                  = &gObjectEventGraphicsInfo_SSAnne,
 #endif // IS_FRLG
+// Begin Magiya's Custom Additions
+    [OBJ_EVENT_GFX_AITURO]                   = &gObjectEventGraphicsInfo_AITuro,
+    [OBJ_EVENT_GFX_HUMANTURO]                = &gObjectEventGraphicsInfo_HumanTuro,
+    [OBJ_EVENT_GFX_HOLOGRAMTURO]             = &gObjectEventGraphicsInfo_HologramTuro,
+// End Magiya's Custom Additions
 };
 
 const struct ObjectEventGraphicsInfo *const gMauvilleOldManGraphicsInfoPointers[] = {

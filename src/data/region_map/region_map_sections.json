@@ -1626,6 +1626,14 @@
       "y": 4,
       "width": 1,
       "height": 1
+    },
+    {
+      "id": "MAPSEC_TWILIGHT_TOWN",
+      "name": "TWILIGHT TOWN"
+    },
+    {
+      "id": "MAPSEC_ROUTE_901",
+      "name": "ROUTE 901"
     }
   ]
 }

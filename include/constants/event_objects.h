@@ -413,6 +413,11 @@ enum
     OBJ_EVENT_GFX_PUSHABLE_BOULDER_FRLG,
     OBJ_EVENT_GFX_CUTTABLE_TREE_FRLG,
     OBJ_EVENT_GFX_BREAKABLE_ROCK_FRLG,
+// Begin Magiya's Custom Additions
+    OBJ_EVENT_GFX_AITURO,
+    OBJ_EVENT_GFX_HUMANTURO,
+    OBJ_EVENT_GFX_HOLOGRAMTURO,
+// End Magiya's Custom Additions
     NUM_OBJ_EVENT_GFX,
 };
 
@@ -610,10 +615,16 @@ enum
 #define OBJ_EVENT_PAL_TAG_LIGHT_2                 0x8002
 #define OBJ_EVENT_PAL_TAG_EMOTES                  0x8003
 #define OBJ_EVENT_PAL_TAG_NEON_LIGHT              0x8004
+
+// Begin Magiya's Custom Additions
+#define OBJ_EVENT_PAL_AITURO                      0x2000
+#define OBJ_EVENT_PAL_HUMANTURO                   0x2001
+#define OBJ_EVENT_PAL_HOLOGRAMTURO                0x2002
+// End Magiya's Custom Additions
+
 // Not a real OW palette tag; used for the white flash applied to followers
 #define OBJ_EVENT_PAL_TAG_WHITE                   (OBJ_EVENT_PAL_TAG_NONE - 1)
 #define OBJ_EVENT_PAL_TAG_NONE                    0x11FF
-
 // This + localId is used as the tileTag
 // for compressed graphicsInfos
 // '(C)ompressed (E)vent'

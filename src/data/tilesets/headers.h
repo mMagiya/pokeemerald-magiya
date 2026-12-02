@@ -1541,3 +1541,14 @@ const struct Tileset gTileset_HallOfFame =
 };
 
 #endif // IS_FRLG
+
+const struct Tileset gTileset_BrickCafeInterior =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_BrickCafeInterior,
+    .palettes = gTilesetPalettes_BrickCafeInterior,
+    .metatiles = gMetatiles_BrickCafeInterior,
+    .metatileAttributes = gMetatileAttributes_BrickCafeInterior,
+    .callback = NULL,
+};

@@ -633,3 +633,12 @@ const u16 gObjectEventPic_PidgeyOld[] = INCGFX_U16("graphics/object_events/pics/
 const u16 gObjectEventPic_ClefairyOld[] = INCGFX_U16("graphics/object_events/pics/pokemon_old/clefairy.png", ".4bpp", "-mwidth 2 -mheight 2");
 
 #endif // IS_FRLG
+
+// Begin Magiya's Custom Additions
+const u32 gObjectEventPic_AITuro[] = INCGFX_U32("graphics/object_events/pics/people/turo/ai.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_AITuro[] = INCGFX_U16("graphics/object_events/palettes/turo/turo.pal", ".gbapal");
+const u32 gObjectEventPic_HumanTuro[] = INCGFX_U32("graphics/object_events/pics/people/turo/human.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_HumanTuro[] = INCGFX_U16("graphics/object_events/palettes/turo/turo.pal", ".gbapal");
+const u32 gObjectEventPic_HologramTuro[] = INCGFX_U32("graphics/object_events/pics/people/turo/hologram.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_HologramTuro[] = INCGFX_U16("graphics/object_events/palettes/turo/hologram.pal", ".gbapal");
+// End Magiya's Custom Additions

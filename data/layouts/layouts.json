@@ -9323,6 +9323,56 @@
       "border_height": 2,
       "border_width": 2,
       "layout_version": "frlg"
+    },
+    {
+      "id": "LAYOUT_TWILIGHT_TOWN",
+      "name": "TwilightTown_Layout",
+      "width": 32,
+      "height": 26,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Petalburg",
+      "border_filepath": "data/layouts/TwilightTown/border.bin",
+      "blockdata_filepath": "data/layouts/TwilightTown/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE901",
+      "name": "Route901_Layout",
+      "width": 32,
+      "height": 82,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Petalburg",
+      "border_filepath": "data/layouts/Route901/border.bin",
+      "blockdata_filepath": "data/layouts/Route901/map.bin"
+    },
+    {
+      "id": "LAYOUT_TWILIGHT_TOWN_APOTHECARY",
+      "name": "TwilightTown_Apothecary_Layout",
+      "width": 16,
+      "height": 11,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_BrickCafeInterior",
+      "border_filepath": "data/layouts/TwilightTown_Apothecary/border.bin",
+      "blockdata_filepath": "data/layouts/TwilightTown_Apothecary/map.bin"
+    },
+    {
+      "id": "LAYOUT_TWILIGHT_TOWN_ABANDONED_SHACK",
+      "name": "TwilightTown_AbandonedShack_Layout",
+      "width": 12,
+      "height": 9,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_Lab",
+      "border_filepath": "data/layouts/TwilightTown_AbandonedShack/border.bin",
+      "blockdata_filepath": "data/layouts/TwilightTown_AbandonedShack/map.bin"
+    },
+    {
+      "id": "LAYOUT_TWILIGHT_TOWN_INDOOR",
+      "name": "TwilightTown_Indoor_Layout",
+      "width": 44,
+      "height": 9,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_GenericBuilding",
+      "border_filepath": "data/layouts/TwilightTown_Indoor/border.bin",
+      "blockdata_filepath": "data/layouts/TwilightTown_Indoor/map.bin"
     }
   ]
 }
