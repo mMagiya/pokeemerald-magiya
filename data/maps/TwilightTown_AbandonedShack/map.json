@@ -2,7 +2,7 @@
   "id": "MAP_TWILIGHT_TOWN_ABANDONED_SHACK",
   "name": "TwilightTown_AbandonedShack",
   "layout": "LAYOUT_TWILIGHT_TOWN_ABANDONED_SHACK",
-  "music": "MUS_RG_LAVENDER",
+  "music": "MUS_TCG_DUEL",
   "region_map_section": "MAPSEC_TWILIGHT_TOWN",
   "requires_flash": false,
   "weather": "WEATHER_NONE",
