@@ -6754,7 +6754,6 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         )
         .levelUpLearnset = sWailordLevelUpLearnset,
         .teachableLearnset = sWailordTeachableLearnset,
-        .formChangeTable = sWailordFormChangeTable,
     },
 #endif //P_FAMILY_WAILMER
 
@@ -7550,7 +7549,6 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         )
         .levelUpLearnset = sFlygonLevelUpLearnset,
         .teachableLearnset = sFlygonTeachableLearnset,
-        .formChangeTable = sFlygonFormChangeTable,
     },
 #endif //P_FAMILY_TRAPINCH
 
