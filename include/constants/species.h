@@ -1695,6 +1695,10 @@ enum __attribute__((packed)) Species
 // Begin Magiya's Custom Additions
     SPECIES_EKANS_INFINITE          = 1573,
     SPECIES_ARBOK_INFINITE          = 1574,
+    SPECIES_SHELLOS_NORTH           = 1575,
+    SPECIES_SHELLOS_SOUTH           = 1576,
+//    SPECIES_GASTRODON_NORTH         = 1577,
+//    SPECIES_GASTRODON_SOUTH         = 1578,
 // End Magiya's Custom Additions
 
     SPECIES_CUSTOM_END,
