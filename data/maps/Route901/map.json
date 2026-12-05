@@ -15,8 +15,13 @@
   "connections": [
     {
       "map": "MAP_TWILIGHT_TOWN",
-      "offset": 0,
+      "offset": -2,
       "direction": "down"
+    },
+    {
+      "map": "MAP_FORSORD",
+      "offset": 2,
+      "direction": "right"
     }
   ],
   "object_events": [],

@@ -15,42 +15,42 @@
   "connections": [
     {
       "map": "MAP_ROUTE901",
-      "offset": 0,
+      "offset": 2,
       "direction": "up"
     }
   ],
   "object_events": [],
   "warp_events": [
     {
-      "x": 13,
+      "x": 11,
       "y": 7,
       "elevation": 0,
       "dest_map": "MAP_TWILIGHT_TOWN_APOTHECARY",
       "dest_warp_id": "0"
     },
     {
-      "x": 5,
+      "x": 3,
       "y": 5,
       "elevation": 0,
       "dest_map": "MAP_TWILIGHT_TOWN_ABANDONED_SHACK",
       "dest_warp_id": "0"
     },
     {
-      "x": 21,
+      "x": 19,
       "y": 10,
       "elevation": 0,
       "dest_map": "MAP_TWILIGHT_TOWN_INDOOR",
       "dest_warp_id": "0"
     },
     {
-      "x": 9,
+      "x": 7,
       "y": 20,
       "elevation": 0,
       "dest_map": "MAP_TWILIGHT_TOWN_INDOOR",
       "dest_warp_id": "2"
     },
     {
-      "x": 20,
+      "x": 18,
       "y": 22,
       "elevation": 0,
       "dest_map": "MAP_TWILIGHT_TOWN_INDOOR",
@@ -61,7 +61,7 @@
   "bg_events": [
     {
       "type": "sign",
-      "x": 16,
+      "x": 14,
       "y": 14,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
@@ -69,7 +69,7 @@
     },
     {
       "type": "sign",
-      "x": 6,
+      "x": 4,
       "y": 6,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
@@ -77,7 +77,7 @@
     },
     {
       "type": "sign",
-      "x": 15,
+      "x": 13,
       "y": 8,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
@@ -85,7 +85,7 @@
     },
     {
       "type": "sign",
-      "x": 19,
+      "x": 17,
       "y": 10,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
@@ -93,7 +93,7 @@
     },
     {
       "type": "sign",
-      "x": 7,
+      "x": 5,
       "y": 21,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
@@ -101,7 +101,7 @@
     },
     {
       "type": "sign",
-      "x": 21,
+      "x": 19,
       "y": 23,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
@@ -109,7 +109,7 @@
     },
     {
       "type": "sign",
-      "x": 13,
+      "x": 11,
       "y": 1,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",

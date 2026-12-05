@@ -1165,7 +1165,8 @@
     "SevenIsland_SevaultCanyon_House_Frlg"
   ],
   "gMapGroup_InfiniteTowns": [
-    "TwilightTown"
+    "TwilightTown",
+    "Forsord"
   ],
   "gMapGroup_InfiniteRoutes": [
     "Route901"

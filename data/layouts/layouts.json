@@ -9327,7 +9327,7 @@
     {
       "id": "LAYOUT_TWILIGHT_TOWN",
       "name": "TwilightTown_Layout",
-      "width": 32,
+      "width": 28,
       "height": 26,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Petalburg",
@@ -9337,8 +9337,8 @@
     {
       "id": "LAYOUT_ROUTE901",
       "name": "Route901_Layout",
-      "width": 32,
-      "height": 82,
+      "width": 24,
+      "height": 53,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Petalburg",
       "border_filepath": "data/layouts/Route901/border.bin",
@@ -9373,6 +9373,16 @@
       "secondary_tileset": "gTileset_GenericBuilding",
       "border_filepath": "data/layouts/TwilightTown_Indoor/border.bin",
       "blockdata_filepath": "data/layouts/TwilightTown_Indoor/map.bin"
+    },
+    {
+      "id": "LAYOUT_FORSORD",
+      "name": "Forsord_Layout",
+      "width": 22,
+      "height": 27,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Petalburg",
+      "border_filepath": "data/layouts/Forsord/border.bin",
+      "blockdata_filepath": "data/layouts/Forsord/map.bin"
     }
   ]
 }
