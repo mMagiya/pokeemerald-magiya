@@ -44,7 +44,6 @@ static void TilesetAnim_BikeShop(u16);
 static void TilesetAnim_BattlePyramid(u16);
 static void TilesetAnim_BattleDome(u16);
 static void QueueAnimTiles_General_Flower(u16);
-static void QueueAnimTiles_General_LightGrassFlower(u16);
 static void QueueAnimTiles_General_Water(u16);
 static void QueueAnimTiles_General_SandWaterEdge(u16);
 static void QueueAnimTiles_General_Waterfall(u16);
@@ -86,19 +85,6 @@ const u16 *const gTilesetAnims_General_Flower[] = {
     gTilesetAnims_General_Flower_Frame0,
     gTilesetAnims_General_Flower_Frame2
 };
-
-// Begin Magiya's Custom Additions
-const u16 gTilesetAnims_General_LightGrassFlower_Frame1[] = INCGFX_U16("data/tilesets/primary/general/anim/lightgrassflower/1.png", ".4bpp");
-const u16 gTilesetAnims_General_LightGrassFlower_Frame0[] = INCGFX_U16("data/tilesets/primary/general/anim/lightgrassflower/0.png", ".4bpp");
-const u16 gTilesetAnims_General_LightGrassFlower_Frame2[] = INCGFX_U16("data/tilesets/primary/general/anim/lightgrassflower/2.png", ".4bpp");
-
-const u16 *const gTilesetAnims_General_LightGrassFlower[] = {
-    gTilesetAnims_General_LightGrassFlower_Frame0,
-    gTilesetAnims_General_LightGrassFlower_Frame1,
-    gTilesetAnims_General_LightGrassFlower_Frame0,
-    gTilesetAnims_General_LightGrassFlower_Frame2
-};
-// End Magiya's Custom Additions
 
 const u16 gTilesetAnims_General_Water_Frame0[] = INCGFX_U16("data/tilesets/primary/general/anim/water/0.png", ".4bpp");
 const u16 gTilesetAnims_General_Water_Frame1[] = INCGFX_U16("data/tilesets/primary/general/anim/water/1.png", ".4bpp");
@@ -647,8 +633,6 @@ static void TilesetAnim_General(u16 timer)
 {
     if (timer % 16 == 0)
         QueueAnimTiles_General_Flower(timer / 16);
-    if (timer % 16 == 0)
-        QueueAnimTiles_General_LightGrassFlower(timer / 16);
     if (timer % 16 == 1)
         QueueAnimTiles_General_Water(timer / 16);
     if (timer % 16 == 2)
@@ -669,12 +653,6 @@ static void QueueAnimTiles_General_Flower(u16 timer)
 {
     u16 i = timer % ARRAY_COUNT(gTilesetAnims_General_Flower);
     AppendTilesetAnimToBuffer(gTilesetAnims_General_Flower[i], (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(508)), 4 * TILE_SIZE_4BPP);
-}
-
-static void QueueAnimTiles_General_LightGrassFlower(u16 timer)
-{
-    u16 i = timer % ARRAY_COUNT(gTilesetAnims_General_LightGrassFlower);
-    AppendTilesetAnimToBuffer(gTilesetAnims_General_LightGrassFlower[i], (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(508)), 4 * TILE_SIZE_4BPP);
 }
 
 static void QueueAnimTiles_General_Water(u16 timer)

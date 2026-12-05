@@ -6693,4 +6693,10 @@ static const struct SpriteFrameImage sPicTable_Pecharunt[] = {
 };
 #endif //P_FAMILY_PECHARUNT
 
+// Begin Magiya's Custom Additions
+#if P_ENABLE_CUSTOMS
+#include "custom_followers.h"
+#endif //P_ENABLE_CUSTOMS
+// End Magiya's Custom Additions
+
 #endif //OW_POKEMON_OBJECT_EVENTS
