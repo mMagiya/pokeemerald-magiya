@@ -9378,7 +9378,7 @@
       "id": "LAYOUT_FORSORD",
       "name": "Forsord_Layout",
       "width": 22,
-      "height": 27,
+      "height": 30,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Petalburg",
       "border_filepath": "data/layouts/Forsord/border.bin",
